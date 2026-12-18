@@ -3,7 +3,7 @@ import ChartCard from '../components/ChartCard.jsx'
 import SectionHeader from '../components/SectionHeader.jsx'
 
 const COLORS = ['#3b82f6', '#06b6d4', '#10b981', '#f59e0b', '#8b5cf6', '#f43f5e', '#ec4899', '#14b8a6', '#a855f7', '#fb923c']
-`````
+
 const CustomTooltip = ({ active, payload, label }) => {
   if (!active || !payload?.length) return null
   return (
