@@ -15,7 +15,6 @@ const CustomTooltip = ({ active, payload, label }) => {
     </div>
   )
 }
-
 export default function Products({ data }) {
   if (!data) return null
   const products = data.top_products || []
