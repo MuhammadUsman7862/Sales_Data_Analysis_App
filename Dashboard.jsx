@@ -3,7 +3,7 @@ import { LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, R
 import KpiCard from '../components/KpiCard.jsx'
 import ChartCard from '../components/ChartCard.jsx'
 import SectionHeader from '../components/SectionHeader.jsx'
-`````````
+```````
 const fmt = (n) => n >= 1000 ? `$${(n / 1000).toFixed(1)}K` : `$${n.toFixed(0)}`
 const COLORS = ['#3b82f6', '#06b6d4', '#10b981', '#f59e0b', '#8b5cf6', '#f43f5e']
 
