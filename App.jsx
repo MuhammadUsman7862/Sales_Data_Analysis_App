@@ -16,7 +16,7 @@ async function parseError(res, fallbackMessage) {
     return fallbackMessage
   }
 }
-`````
+
 export default function App() {
   const [page, setPage] = useState('upload')
   const [data, setData] = useState(null)
