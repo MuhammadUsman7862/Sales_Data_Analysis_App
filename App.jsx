@@ -7,7 +7,7 @@ import DataTable from './pages/DataTable.jsx'
 import UploadPage from './pages/UploadPage.jsx'
 
 const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
-``````
+````
 async function parseError(res, fallbackMessage) {
   try {
     const payload = await res.json()
